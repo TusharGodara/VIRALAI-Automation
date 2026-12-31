@@ -1,23 +1,23 @@
 # VIRALAI Video Draft 3
-Date: 30 December 2026
+Date: 31 December 2026
 
 ## Topic
-अभिषेक शर्मा
+mcc
 
 ## Language
 Hinglish (Hindi + English)
 
 ## Opening hook
-Kya aap jaante hain अभिषेक शर्मा ke baare mein?
+Kya aap jaante hain mcc ke baare mein?
 
 ## Script draft
-Aaj hum baat karenge अभिषेक शर्मा ke baare mein.
+Aaj hum baat karenge mcc ke baare mein.
 Is topic ko samajhna kyun zaroori hai?
 Pehle facts verify karein, phir 2-3 important points explain karein.
 End mein viewers se apni राय share karne ko kahein.
 
 ## Caption
-अभिषेक शर्मा | Explained in Hinglish
+mcc | Explained in Hinglish
 
 ## Hashtags
 #VIRALAI #TrendingIndia #Shorts
