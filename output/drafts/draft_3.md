@@ -1,23 +1,23 @@
 # VIRALAI Video Draft 3
-Date: 31 December 2026
+Date: 01 January 2027
 
 ## Topic
-mcc
+सैम अयूब
 
 ## Language
 Hinglish (Hindi + English)
 
 ## Opening hook
-Kya aap jaante hain mcc ke baare mein?
+Kya aap jaante hain सैम अयूब ke baare mein?
 
 ## Script draft
-Aaj hum baat karenge mcc ke baare mein.
+Aaj hum baat karenge सैम अयूब ke baare mein.
 Is topic ko samajhna kyun zaroori hai?
 Pehle facts verify karein, phir 2-3 important points explain karein.
 End mein viewers se apni राय share karne ko kahein.
 
 ## Caption
-mcc | Explained in Hinglish
+सैम अयूब | Explained in Hinglish
 
 ## Hashtags
 #VIRALAI #TrendingIndia #Shorts

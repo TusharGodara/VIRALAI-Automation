@@ -1,23 +1,23 @@
 # VIRALAI Video Draft 1
-Date: 31 December 2026
+Date: 01 January 2027
 
 ## Topic
-આગાહી
+पाकिस्तान
 
 ## Language
 Hinglish (Hindi + English)
 
 ## Opening hook
-Kya aap jaante hain આગાહી ke baare mein?
+Kya aap jaante hain पाकिस्तान ke baare mein?
 
 ## Script draft
-Aaj hum baat karenge આગાહી ke baare mein.
+Aaj hum baat karenge पाकिस्तान ke baare mein.
 Is topic ko samajhna kyun zaroori hai?
 Pehle facts verify karein, phir 2-3 important points explain karein.
 End mein viewers se apni राय share karne ko kahein.
 
 ## Caption
-આગાહી | Explained in Hinglish
+पाकिस्तान | Explained in Hinglish
 
 ## Hashtags
 #VIRALAI #TrendingIndia #Shorts
